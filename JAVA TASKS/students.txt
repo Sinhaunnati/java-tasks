@@ -1,0 +1,5 @@
+unnati,5,A
+Nisjam,8,cd "c:\Users\ASUS\OneDrive\Desktop\JAVA TASKS\" ; if ($?) { javac StudentManagementSystem.java } ; if ($?) { java StudentManagementSystem }
+Neha,7,A
+neha,1,A
+sia,2,A
